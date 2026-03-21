@@ -11,7 +11,7 @@
                 {% endif %}
             </div>
 
-            <div style="margin:1rem 0;line-height:1.8;white-space:pre-wrap">{{ question.description }}</div>
+            <div style="margin:1rem 0;line-height:1.8;white-space:pre-wrap">{{ question.description | inline_code }}</div>
 
             {% if question.hint %}
             <details style="margin:1rem 0">
